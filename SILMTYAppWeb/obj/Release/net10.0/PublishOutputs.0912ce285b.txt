@@ -1,0 +1,7 @@
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\SILMTYAppWeb.exe
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\appsettings.Development.json
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\appsettings.json
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\SILMTYAppWeb.dll
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\SILMTYAppWeb.runtimeconfig.json
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\SILMTYAppWeb.pdb
+C:\Users\Santiago\source\repos\SILMTYAppWeb\publish\SILMTYAppWeb.deps.json

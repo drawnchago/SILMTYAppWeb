@@ -1,0 +1,7 @@
+.vs/
+[Bb]in/
+[Ob]j/
+out/
+publish/
+.DS_Store
+*.user
